@@ -1,0 +1,26 @@
+{
+  "required_features": [
+    "Age",
+    "AnnualIncome",
+    "Gender",
+    "LoyaltyProgram",
+    "DiscountsAvailed"
+  ],
+  "numeric_features": [
+    "Age",
+    "AnnualIncome",
+    "Gender",
+    "LoyaltyProgram",
+    "DiscountsAvailed"
+  ],
+  "categories": {
+    "Gender": [
+      0,
+      1
+    ],
+    "LoyaltyProgram": [
+      0,
+      1
+    ]
+  }
+}
